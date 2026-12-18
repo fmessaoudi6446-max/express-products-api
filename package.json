@@ -1,0 +1,15 @@
+{
+  "name": "express-products-api",
+  "version": "1.0.0",
+  "description": "API Express avec MongoDB et cache Redis pour les produits dummyjson.com",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^7.10.1",
+    "redis": "^6.4.0"
+  }
+}
